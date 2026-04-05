@@ -1,0 +1,12 @@
+# Credenciales y llaves (CRÍTICO)
+data/serviceAccountKey.json
+*.json
+
+# Archivos basura de sistema
+.DS_Store
+__pycache__/
+*.pyc
+
+# Reportes y resultados (Privacidad)
+reports/
+exports/
